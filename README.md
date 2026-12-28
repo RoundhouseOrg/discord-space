@@ -41,6 +41,7 @@ That is what running unattended agents is actually like.
 ## Development
 
 Requires Node 22+.
+Run `nvm use` to select it (reads `.nvmrc`).
 
 ```sh
 npm install
